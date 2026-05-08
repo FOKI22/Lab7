@@ -1,43 +1,26 @@
 /**
- * Клас Situation описує ситуацію з назвою, описом, рівнем складності та ознакою критичності.
- * Його можна використовувати для зберігання та обробки базової інформації про певну ситуацію.
+ * Клас Situation описує ситуацію з назвою, описом,
+ * рівнем складності та ознакою критичності.
  */
 public class Situation {
 
-    /**
-     * Назва ситуації.
-     */
+    // private, тому що назва ситуації не повинна змінюватися напряму з інших класів
     private String title;
 
-    /**
-     * Опис ситуації.
-     */
+    // private, тому що опис повинен змінюватися тільки через методи класу
     private String description;
 
-    /**
-     * Рівень складності ситуації.
-     */
+    // private, тому що рівень складності потрібно контролювати через методи
     private int difficultyLevel;
 
-    /**
-     * Показує, чи є ситуація критичною.
-     */
+    // private, тому що стан критичності не повинен змінюватися напряму
     private boolean isCritical;
 
-    /**
-     * Конструктор без параметрів.
-     */
+    // public, тому що конструктор має бути доступний для створення об'єктів
     public Situation() {
     }
 
-    /**
-     * Конструктор з параметрами для ініціалізації всіх полів.
-     *
-     * @param title назва ситуації
-     * @param description опис ситуації
-     * @param difficultyLevel рівень складності ситуації
-     * @param isCritical ознака критичності ситуації
-     */
+    // public, тому що конструктор використовується для ініціалізації об'єкта
     public Situation(String title, String description, int difficultyLevel, boolean isCritical) {
         this.title = title;
         this.description = description;
@@ -45,74 +28,42 @@ public class Situation {
         this.isCritical = isCritical;
     }
 
-    /**
-     * Повертає назву ситуації.
-     *
-     * @return назва ситуації
-     */
+    // public, тому що метод повинен бути доступний з інших класів
     public String getTitle() {
         return title;
     }
 
-    /**
-     * Встановлює назву ситуації.
-     *
-     * @param title назва ситуації
-     */
+    // public, тому що метод дозволяє безпечно змінювати значення поля
     public void setTitle(String title) {
         this.title = title;
     }
 
-    /**
-     * Повертає опис ситуації.
-     *
-     * @return опис ситуації
-     */
+    // public, тому що метод використовується для отримання опису
     public String getDescription() {
         return description;
     }
 
-    /**
-     * Встановлює опис ситуації.
-     *
-     * @param description опис ситуації
-     */
+    // public, тому що метод дозволяє змінювати опис контрольовано
     public void setDescription(String description) {
         this.description = description;
     }
 
-    /**
-     * Повертає рівень складності ситуації.
-     *
-     * @return рівень складності ситуації
-     */
+    // public, тому що метод використовується для отримання рівня складності
     public int getDifficultyLevel() {
         return difficultyLevel;
     }
 
-    /**
-     * Встановлює рівень складності ситуації.
-     *
-     * @param difficultyLevel рівень складності ситуації
-     */
+    // public, тому що метод дозволяє змінювати рівень складності
     public void setDifficultyLevel(int difficultyLevel) {
         this.difficultyLevel = difficultyLevel;
     }
 
-    /**
-     * Повертає ознаку критичності ситуації.
-     *
-     * @return true, якщо ситуація критична, інакше false
-     */
+    // public, тому що метод використовується для перевірки критичності ситуації
     public boolean isCritical() {
         return isCritical;
     }
 
-    /**
-     * Встановлює ознаку критичності ситуації.
-     *
-     * @param critical true, якщо ситуація критична, інакше false
-     */
+    // public, тому що метод дозволяє змінювати стан критичності
     public void setCritical(boolean critical) {
         isCritical = critical;
     }
